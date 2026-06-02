@@ -1,0 +1,454 @@
+body{
+
+    margin:0;
+
+    font-family:Arial;
+
+    background: linear-gradient(135deg, #1b3b6f, #0f5f77);
+
+    color:white;
+}
+
+
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:20px;
+}
+
+
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:25px;
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+}
+
+
+
+.logo{
+
+    color:cyan;
+}
+
+
+
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)
+    ),
+    url("../images/background.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    animation:zoomBg 8s infinite alternate;
+}
+
+
+
+@keyframes zoomBg{
+
+    from{
+
+        background-size:100%;
+    }
+
+    to{
+
+        background-size:110%;
+    }
+
+}
+
+
+
+
+.typing-text{
+
+    font-size:55px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    border-right:3px solid cyan;
+
+    width:0;
+
+    animation:
+    typing 3s steps(30,end) forwards,
+    blink .8s infinite;
+}
+
+
+
+@keyframes typing{
+
+    from{
+
+        width:0;
+    }
+
+    to{
+
+        width:100%;
+    }
+
+}
+
+
+
+@keyframes blink{
+
+    50%{
+
+        border-color:transparent;
+    }
+
+}
+
+
+
+
+.fade-in{
+
+    opacity:0;
+
+    animation:fadeIn 2s forwards;
+}
+
+
+
+@keyframes fadeIn{
+
+    to{
+
+        opacity:1;
+    }
+
+}
+
+
+
+
+.slide-up{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    animation:slideUp 2s forwards;
+
+    animation-delay:1s;
+}
+
+
+
+@keyframes slideUp{
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+
+}
+
+
+
+
+.hero-btn{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.5s;
+}
+
+
+
+.hero-btn:hover{
+
+    transform:scale(1.1);
+}
+
+
+
+
+.services-section{
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+
+
+.features{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+}
+
+
+
+.feature-card{
+
+    width:250px;
+
+    background:white;
+
+    color:black;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    transition:.5s;
+}
+
+
+
+.feature-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.05);
+}
+
+
+
+
+.contact-section{
+
+    text-align:center;
+
+    padding:70px 20px;
+}
+
+.contact-card{
+
+    max-width:520px;
+
+    margin:0 auto;
+
+    padding:40px 30px;
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius:24px;
+
+    box-shadow: 0 24px 60px rgba(0,0,0,0.25);
+}
+
+.contact-card h1{
+
+    margin-bottom:14px;
+
+}
+
+.contact-intro{
+
+    margin:0 auto 30px;
+
+    max-width:420px;
+
+    color: #e0e8ff;
+
+    line-height:1.7;
+}
+
+
+
+input,
+textarea{
+
+    display:block;
+
+    margin:20px auto;
+
+    width:300px;
+
+    padding:12px;
+}
+
+
+
+button{
+
+    padding:12px 30px;
+
+    cursor:pointer;
+}
+
+
+
+.page{
+
+    text-align:center;
+
+    padding:100px;
+}
+
+.course-list{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:24px;
+
+    margin-top:40px;
+    padding:0;
+}
+
+.course-card{
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius:18px;
+
+    width:220px;
+
+    padding:25px;
+
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+
+    transition: transform .3s ease, background .3s ease;
+}
+
+.course-card:hover{
+
+    transform: translateY(-8px);
+
+    background: rgba(255,255,255,0.18);
+}
+
+.course-card h3{
+
+    margin-top:0;
+
+    margin-bottom:12px;
+
+    font-size:1.2rem;
+
+}
+
+.course-card p{
+
+    margin:0;
+
+    color: #e6e6e6;
+
+    line-height:1.6;
+}
+
+.trainer-list{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:24px;
+
+    margin-top:40px;
+    padding:0;
+}
+
+.trainer-card{
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius:18px;
+
+    width:220px;
+
+    padding:25px;
+
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+
+    transition: transform .3s ease, background .3s ease;
+}
+
+.trainer-card:hover{
+
+    transform: translateY(-8px);
+
+    background: rgba(255,255,255,0.18);
+}
+
+.trainer-card h3{
+
+    margin-top:0;
+
+    margin-bottom:12px;
+
+    font-size:1.2rem;
+
+}
+
+.trainer-card p{
+
+    margin:0;
+
+    color: #e6e6e6;
+
+    line-height:1.6;
+}
