@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Services - TechNova</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 24px;
+        }
+        nav .logo {
+            margin: 0;
+            font-size: 28px;
+            color: #1ed6ff;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .page-header {
+            text-align: center;
+            padding: 20px 24px 0;
+        }
+        .page-header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+        .page-header p {
+            max-width: 760px;
+            margin: 12px auto 0;
+            color: #ddd;
+            line-height: 1.6;
+        }
+        .service-layout {
+            display: flex;
+            gap: 40px;
+            padding: 40px 24px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        .left-column,
+        .right-column {
+            flex: 1 1 320px;
+            min-width: 320px;
+        }
+        .left-column ol {
+            counter-reset: step;
+            padding-left: 0;
+            margin: 0;
+        }
+        .left-column li {
+            list-style: none;
+            margin-bottom: 28px;
+            padding-left: 40px;
+            position: relative;
+            line-height: 1.8;
+        }
+        .left-column li::before {
+            counter-increment: step;
+            content: counter(step) ".";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 20px;
+            color: #1ed6ff;
+        }
+        .left-column li strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .right-column .service-image {
+            width: 100%;
+            border-radius: 14px;
+            display: block;
+        }
+        .what-we-offer {
+            padding: 40px 24px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .what-we-offer h2 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+        .what-we-offer p {
+            color: #ddd;
+            line-height: 1.7;
+            max-width: 760px;
+            margin: 18px auto;
+        }
+        .what-we-offer ul {
+            margin: 18px auto;
+            padding-left: 20px;
+            color: #ddd;
+            max-width: 760px;
+            text-align: left;
+            display: inline-block;
+        }
+        .what-we-offer ul li {
+            margin-bottom: 12px;
+        }
+        .what-we-offer h3 {
+            margin-top: 28px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 class="logo">TechNova</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h1>Web Development Services</h1>
+        <p>We create modern, responsive, and user-friendly websites tailored to your business. Our solutions focus on clean design, smooth functionality, fast performance, and mobile compatibility using the latest web technologies.</p>
+    </section>
+
+    <section class="service-layout">
+        <div class="left-column">
+            <ol>
+                <li>
+                    <strong>UI/UX Design</strong>
+                    We design attractive and intuitive user interfaces that enhance engagement and make digital products easy to use.
+                </li>
+                <li>
+                    <strong>E-commerce Development</strong>
+                    We build secure online stores with product management, shopping carts, and payment integration for seamless online business operations.
+                </li>
+                <li>
+                    <strong>Web Application Development</strong>
+                    We develop dynamic web applications such as dashboards, booking systems, and customer portals with scalable, secure solutions.
+                </li>
+                <li>
+                    <strong>Maintenance & Support</strong>
+                    We provide regular updates, bug fixes, security improvements, and performance optimization to keep your website running smoothly.
+                </li>
+            </ol>
+        </div>
+
+        <div class="right-column">
+            <img src="images/web-development.jpg" alt="Web Development" class="service-image">
+        </div>
+    </section>
+
+    <section class="what-we-offer">
+        <h2>What We Offer</h2>
+        <p>At TechNova, our web development services include a full suite of capabilities designed to launch and grow your digital presence.</p>
+        <ul>
+            <li>Custom website design and development</li>
+            <li>Responsive and mobile-friendly sites</li>
+            <li>E-commerce platforms</li>
+            <li>Content management systems (CMS)</li>
+            <li>API integration and backend development</li>
+            <li>SEO optimization</li>
+        </ul>
+        <h3>Why Choose Us?</h3>
+        <p>We deliver fast, secure, and scalable web applications built with clean code and modern tools. Our development process is collaborative, transparent, and focused on business outcomes.</p>
+        <p>Contact us to discuss your project and get a tailored development plan.</p>
+    </section>
+</body>
+</html>

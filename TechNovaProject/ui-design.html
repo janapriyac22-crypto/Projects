@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Design Services - TechNova</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 24px;
+        }
+        nav .logo {
+            margin: 0;
+            font-size: 28px;
+            color: #1ed6ff;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .page-header {
+            text-align: center;
+            padding: 20px 24px 0;
+        }
+        .page-header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+        .page-header p {
+            max-width: 760px;
+            margin: 12px auto 0;
+            color: #ddd;
+            line-height: 1.6;
+        }
+        .service-layout {
+            display: flex;
+            gap: 40px;
+            padding: 40px 24px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        .left-column,
+        .right-column {
+            flex: 1 1 320px;
+            min-width: 320px;
+        }
+        .left-column ol {
+            counter-reset: step;
+            padding-left: 0;
+            margin: 0;
+        }
+        .left-column li {
+            list-style: none;
+            margin-bottom: 28px;
+            padding-left: 40px;
+            position: relative;
+            line-height: 1.8;
+        }
+        .left-column li::before {
+            counter-increment: step;
+            content: counter(step) ".";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 20px;
+            color: #1ed6ff;
+        }
+        .left-column li strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .right-column .service-image {
+            width: 100%;
+            border-radius: 14px;
+            display: block;
+        }
+        .what-we-offer {
+            padding: 40px 24px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .what-we-offer h2 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+        .what-we-offer p {
+            color: #ddd;
+            line-height: 1.7;
+            max-width: 760px;
+            margin: 18px auto;
+        }
+        .what-we-offer ul {
+            margin: 18px auto;
+            padding-left: 20px;
+            color: #ddd;
+            max-width: 760px;
+            text-align: left;
+            display: inline-block;
+        }
+        .what-we-offer ul li {
+            margin-bottom: 12px;
+        }
+        .what-we-offer h3 {
+            margin-top: 28px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 class="logo">TechNova</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h1>UI Design Services</h1>
+        <p>We craft intuitive and visually appealing user interfaces that prioritize user experience. Our designs are modern, accessible, and optimized for all devices, ensuring your digital products stand out and engage users effectively.</p>
+    </section>
+
+    <section class="service-layout">
+        <div class="left-column">
+            <ol>
+                <li>
+                    <strong>Research and Analysis</strong>
+                    We conduct user research, competitor analysis, and usability studies to understand your audience and define design goals.
+                </li>
+                <li>
+                    <strong>Wireframing</strong>
+                    We create low-fidelity wireframes to outline the structure and layout of your interface, focusing on functionality and flow.
+                </li>
+                <li>
+                    <strong>Prototyping</strong>
+                    We build interactive prototypes to test user interactions and gather feedback before final development.
+                </li>
+                <li>
+                    <strong>Visual Design</strong>
+                    We apply branding, colors, typography, and graphics to create a polished, cohesive visual identity.
+                </li>
+                <li>
+                    <strong>Testing and Iteration</strong>
+                    We perform usability testing and iterate on designs based on user feedback to ensure optimal performance.
+                </li>
+            </ol>
+        </div>
+
+        <div class="right-column">
+            <img src="images/ui-design.jpg" alt="UI Design" class="service-image">
+        </div>
+    </section>
+
+    <section class="what-we-offer">
+        <h2>What We Offer</h2>
+        <p>At TechNova, our UI design services encompass a comprehensive approach to creating user-centered interfaces that drive engagement and satisfaction.</p>
+        <ul>
+            <li>Wireframing and prototyping</li>
+            <li>Visual design and branding</li>
+            <li>Interactive design elements</li>
+            <li>Mobile and web app interfaces</li>
+            <li>Usability testing and feedback integration</li>
+            <li>Accessibility compliance</li>
+        </ul>
+        <h3>Why Choose Us?</h3>
+        <p>We combine creativity with data-driven insights to deliver designs that not only look great but also perform exceptionally. Our process includes research, ideation, design, and iteration to ensure the best results.</p>
+        <p>Contact us to transform your ideas into engaging interfaces.</p>
+    </section>
+</body>
+</html>
